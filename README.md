@@ -9,7 +9,7 @@ Career-readiness portfolio pack for **Victor Kevin**, Junior Data Analyst specia
   - Capstone (Track B — Fintech & Mobile Money): https://github.com/kevinvictor4261-design/plp-capstone-b-victor-kevin
   - PesaPap Growth Analytics (A7): https://github.com/kevinvictor4261-design/plp-da-a7-pesapap-growth-analytics
   - Duka Sales & Agent Cleanup (A3): https://github.com/kevinvictor4261-design/plp-da-a3-duka-sales-and-agent-cleanup
-- **LinkedIn Profile & Capstone Post:** [Paste your LinkedIn profile URL] | [Paste your LinkedIn capstone post URL here after publishing]
+- **LinkedIn Profile & Capstone Post:** https://www.linkedin.com/in/victor-kevin-b87651374/
 
 ## Career Pack Contents
 - `README.md` — Portfolio links and overview.
